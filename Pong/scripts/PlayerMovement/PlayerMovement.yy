@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PlayerMovement",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PlayerMovement",
+  "parent":{
+    "name":"Pong",
+    "path":"Pong.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
