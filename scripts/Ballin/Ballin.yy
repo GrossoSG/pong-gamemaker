@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Ballin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Ballin",
+  "parent":{
+    "name":"new_blank",
+    "path":"new_blank.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
