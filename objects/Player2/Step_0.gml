@@ -13,3 +13,4 @@ if (keyboard_check(vk_down)){
 	desce()			
 }
 
+//teste
