@@ -1,0 +1,1 @@
+botao(Jogar, Room1);
